@@ -8,11 +8,10 @@ function reverseString(str) {
 }
 
 console.log("Problem 1:");
-console.log(reverseString("hello")); // Output: "olleh"
-console.log("---");
+console.log(reverseString("hello")); 
 
 
-// Problem 2: Count Vowels in a String
+// Problem 2: Count Vowels 
 function countVowels(str) {
   const vowels = "aeiouAEIOU";
   let count = 0;
@@ -26,8 +25,7 @@ function countVowels(str) {
 }
 
 console.log("Problem 2:");
-console.log(countVowels("programming")); // Output: 3
-console.log("---");
+console.log(countVowels("programming")); 
 
 
 // Problem 3: Check for Palindrome
@@ -47,9 +45,7 @@ function isPalindrome(str) {
 }
 
 console.log("Problem 3:");
-console.log(isPalindrome("madam")); // Output: true
-console.log(isPalindrome("hello")); // Output: false
-console.log("---");
+console.log(isPalindrome("madam")); 
 
 
 // Problem 4: Find the Maximum Number
@@ -65,11 +61,10 @@ function findMax(arr) {
 }
 
 console.log("Problem 4:");
-console.log(findMax([5, 1, 9, 3])); // Output: 9
-console.log("---");
+console.log(findMax([5, 1, 9, 3])); 
 
 
-// Problem 5: Remove Duplicates from an Array
+// Problem 5: Remove Duplicates 
 function removeDuplicates(arr) {
   const unique = [];
   
@@ -91,11 +86,10 @@ function removeDuplicates(arr) {
 }
 
 console.log("Problem 5:");
-console.log(removeDuplicates([1, 2, 2, 3, 4, 4])); // Output: [1, 2, 3, 4]
-console.log("---");
+console.log(removeDuplicates([1, 2, 2, 3, 4, 4])); 
 
 
-// Problem 6: Sum of All Numbers in an Array
+// Problem 6: Sum of All Numbers 
 function sumArray(arr) {
   let sum = 0;
   
@@ -106,11 +100,10 @@ function sumArray(arr) {
 }
 
 console.log("Problem 6:");
-console.log(sumArray([1, 2, 3, 4])); // Output: 10
-console.log("---");
+console.log(sumArray([1, 2, 3, 4])); 
 
 
-// Problem 7: Find Even Numbers in an Array
+// Problem 7: Find Even Numbers
 function findEvenNumbers(arr) {
   const evens = [];
   
@@ -123,37 +116,25 @@ function findEvenNumbers(arr) {
 }
 
 console.log("Problem 7:");
-console.log(findEvenNumbers([1, 2, 3, 4, 5, 6])); // Output: [2, 4, 6]
-console.log("---");
+console.log(findEvenNumbers([1, 2, 3, 4, 5, 6])); 
 
 
-// Problem 8: Capitalize First Letter of Each Word
+// Problem 8: Capitalize First Letter 
 function capitalizeWords(str) {
-  let result = "";
-  let capitalizeNext = true;
+  const words = str.split(" ");
   
-  for (let i = 0; i < str.length; i++) {
-    if (str[i] === " ") {
-      result += str[i];
-      capitalizeNext = true;
-    } else {
-      if (capitalizeNext) {
-        result += str[i].toUpperCase();
-        capitalizeNext = false;
-      } else {
-        result += str[i];
-      }
-    }
+  for (let i = 0; i < words.length; i++) {
+    words[i] = words[i][0].toUpperCase() + words[i].slice(1);
   }
-  return result;
+  
+  return words.join(" ");
 }
 
 console.log("Problem 8:");
-console.log(capitalizeWords("hello world")); // Output: "Hello World"
-console.log("---");
+console.log(capitalizeWords("hello world"));
 
 
-// Problem 9: Find the Factorial of a Number
+// Problem 9: Find the Factorial 
 function factorial(n) {
   let result = 1;
   
@@ -164,8 +145,8 @@ function factorial(n) {
 }
 
 console.log("Problem 9:");
-console.log(factorial(5)); // Output: 120
-console.log("---");
+console.log(factorial(5)); 
+
 
 
 // Problem 10: PingPong Challenge
@@ -175,11 +156,14 @@ function pingPong() {
   for (let i = 1; i <= 20; i++) {
     if (i % 3 === 0 && i % 5 === 0) {
       result.push("PingPong");
-    } else if (i % 3 === 0) {
+    } 
+    else if (i % 3 === 0) {
       result.push("Ping");
-    } else if (i % 5 === 0) {
+    } 
+    else if (i % 5 === 0) {
       result.push("Pong");
-    } else {
+    } 
+    else {
       result.push(i);
     }
   }
@@ -188,4 +172,3 @@ function pingPong() {
 
 console.log("Problem 10:");
 console.log(pingPong().join(", "));
-// Output: 1, 2, Ping, 4, Pong, Ping, 7, 8, Ping, Pong, 11, Ping, 13, 14, PingPong, 16, 17, Ping, 19, Pong
